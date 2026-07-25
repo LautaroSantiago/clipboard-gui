@@ -14,7 +14,7 @@ resto de mis herramientas para Mint MATE ([redshift-gui](#), etc.).
 
 ## Capturas
 
-*(agregar acá una captura de la ventana principal, por ejemplo `docs/screenshot.png`)*
+<img width="1366" height="768" alt="2026-07-25_02-43" src="https://github.com/user-attachments/assets/ff2e1db7-0d34-4476-aa18-0aa34013a44a" />
 
 ## Características
 
